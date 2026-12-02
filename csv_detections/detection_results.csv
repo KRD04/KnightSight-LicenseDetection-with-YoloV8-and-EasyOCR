@@ -1,0 +1,2 @@
+frame_nmr,car_id,car_bbox,license_plate_bbox,license_plate_bbox_score,license_number,license_number_score
+0,0,[2608 8 4536 2623],[1530 3374 3033 4387],0.8349519968032837,20 95,0.6397582131569526
